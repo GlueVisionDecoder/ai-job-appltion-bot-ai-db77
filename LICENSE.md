@@ -1,4 +1,4 @@
-# 
+# Premium AI Job Application Bot modèles. Avec analytique prédictive et traitement en temps réel — optimisé pour des performances maximales.
 
 
 
